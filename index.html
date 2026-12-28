@@ -177,7 +177,7 @@
   </main>
 
   <footer style="{{ S.footer }}">
-    <p style="{{ S.footerP }}">Designed &amp; developed by <a href="https://github.com/samiulAsumel" target="_blank" rel="noopener noreferrer" style="{{ S.footerA }}">samiulAsumel</a> · Built with Claude Code · <a href="https://github.com/samiulAsumel/pts-sas" target="_blank" rel="noopener noreferrer" style="{{ S.footerA }}">View source on GitHub</a></p>
+    <p style="{{ S.footerP }}">&copy; {{ year }} · Designed &amp; developed by <a href="https://github.com/samiulAsumel" target="_blank" rel="noopener noreferrer" style="{{ S.footerA }}">samiulAsumel</a> · Built with Claude Code · <a href="https://github.com/samiulAsumel/pts-sas" target="_blank" rel="noopener noreferrer" style="{{ S.footerA }}">View source on GitHub</a></p>
   </footer>
 
   <div style="{{ S.toast }}">{{ toastMsg }}</div>
@@ -823,7 +823,7 @@ class Component extends DCLogic {
       const d = counts[code];
       const tp = total ? Math.round((d / total) * 100) : 0;
       const active = state.activeTrack === code;
-      return {
+      return { year: new Date().getFullYear(),
         code,
         label: `${code} — ${TRACK_SHORT[code]}`,
         valText: `${d} / ${total}`,
