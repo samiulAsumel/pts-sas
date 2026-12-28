@@ -78,3 +78,7 @@ Static site — deployable as-is to:
 - `PROMPT.md` — the Claude Project system prompt implementing the Day-N teaching protocol
 - Claude Project: Port Tech Specialist (six-track, 880-lesson instructor system)
 - GitHub: [github.com/samiulAsumel](https://github.com/samiulAsumel)
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
